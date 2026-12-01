@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haeun Park — Software Engineer &amp; AI Pipeline Portfolio</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --ink: #111827;
+      --muted: #4b5563;
+      --subtle: #6b7280;
+      --border: #e5e7eb;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 44px 20px 64px;
+    }
+    header {
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+    }
+    .eyebrow {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    h1 {
+      font-size: 2rem;
+      font-weight: 750;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    .lead {
+      margin-top: 10px;
+      font-size: 1rem;
+      color: var(--muted);
+      max-width: 720px;
+    }
+    .links {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .links a {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: border-color 0.15s ease, color 0.15s ease;
+    }
+    .links a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    section {
+      margin-bottom: 34px;
+    }
+    h2 {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--subtle);
+      margin-bottom: 14px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 20px 22px;
+      margin-bottom: 14px;
+    }
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .card-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+    }
+    .card-meta {
+      font-size: 0.85rem;
+      color: var(--subtle);
+    }
+    .card-sub {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .metrics {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .metric {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    ul {
+      padding-left: 18px;
+    }
+    li {
+      font-size: 0.92rem;
+      color: #1f2937;
+      margin-bottom: 5px;
+    }
+    .tags {
+      margin-top: 12px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .tag {
+      font-size: 0.78rem;
+      color: var(--muted);
+      background: #f3f4f6;
+      padding: 2px 8px;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .small-list li {
+      font-size: 0.88rem;
+      margin-bottom: 4px;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+      font-size: 0.82rem;
+      color: var(--subtle);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    @media (max-width: 680px) {
+      .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      h1 {
+        font-size: 1.65rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">Software Engineer · AI Pipeline &amp; Evaluation</div>
+      <h1>Haeun Park (박하은)</h1>
+      <p class="lead">
+        Team Leader at <strong>AI·SW Maestro 17th</strong> and Computer Science senior building production AI pipelines, backend systems, and multilingual LLM workflows. Focused on structured problem decomposition, technical specification authoring, and empirical verification.
+      </p>
+      <div class="links">
+        <a href="https://github.com/haeun9634" target="_blank" rel="noopener">GitHub (@haeun9634)</a>
+        <a href="https://mint10.tistory.com/" target="_blank" rel="noopener">Tech Blog</a>
+        <a href="mailto:haeun9634@naver.com">haeun9634@naver.com</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>Featured Projects &amp; Engineering Case Studies</h2>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="card-title">LORE / Loretoon — Production AI Webtoon Creation Service</div>
+          <div class="card-meta">AI·SW Maestro 17th · 2026 – Present</div>
+        </div>
+        <div class="card-sub">Team Leader &amp; Full Webtoon Domain Owner (lorecomic.com / loretoon.kr)</div>
+        <div class="metrics">
+          <span class="metric">Image Stage 250s → 83s (3× faster)</span>
+          <span class="metric">Episode Time 339s → 192s (-43%)</span>
+          <span class="metric">Input Tokens 162,033 → 18,401 (-88.6%)</span>
+          <span class="metric">Concurrent API 0.09–0.12s (0 errors)</span>
+        </div>
+        <ul>
+          <li><strong>Parallel AI Pipeline Redesign:</strong> Decoupled sequential Python subprocess image generation by introducing textual scene continuity contracts (start/end state per scene), enabling 3-scene parallel execution with deterministic retry/locking.</li>
+          <li><strong>Prompt &amp; Model Evaluation:</strong> Executed a 96-candidate structured evaluation matrix (4 inputs × 3 prompt versions × 2 models) and implemented keyword-filtered lorebook context injection.</li>
+          <li><strong>AI Agent Spec &amp; QA:</strong> Authored structured Markdown engineering rules (<code>CLAUDE.md</code>, domain specs) for AI coding agents (Claude Code, Codex) and audited diffs/execution logs before production rollout (launched Oct 2026; 221 Oct sign-ups).</li>
+          <li><strong>Production DB Pool Incident:</strong> Diagnosed HikariCP connection-pool exhaustion caused by <code>open-in-view</code> holding connections across out-of-transaction JDBC queries; reproduced locally with a 3-connection pool and isolated <code>open-in-view</code> exclusion to the webtoon API.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">Next.js 15</span>
+          <span class="tag">React 19</span>
+          <span class="tag">Java 21</span>
+          <span class="tag">Spring Boot</span>
+          <span class="tag">PostgreSQL</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="card-title">Konnect — Multilingual School Notice Simplification &amp; Translation</div>
+          <div class="card-meta">Jul 2025 – Dec 2025</div>
+        </div>
+        <div class="card-sub">Team Lead &amp; Backend/AI Engineer · Grand Prize &amp; Special Award, Seoul Woman Tech Hackathon</div>
+        <ul>
+          <li>Designed a multi-stage LLM pipeline converting Korean school notices into plain Korean, translating into <strong>7 languages</strong>, generating plain-language guides, and extracting calendar schedules.</li>
+          <li>Persisted intermediate stage outputs in MongoDB so pipeline failures do not lose prior translation/extraction progress.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Java</span>
+          <span class="tag">Spring Boot</span>
+          <span class="tag">OpenAI API</span>
+          <span class="tag">OCR</span>
+          <span class="tag">MongoDB</span>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-top">
+          <div class="card-title">HANDOFF — Developer–AI Collaboration Pattern Analyzer</div>
+          <div class="card-meta">Dec 2025</div>
+        </div>
+        <div class="card-sub">Team Lead &amp; Full-Stack Engineer · Excellence Award, Scoop AI Hackathon in Seoul</div>
+        <ul>
+          <li>Built a Python FastAPI behavioral analyzer, Spring Boot backend, and React/TypeScript Chrome Extension tracking prompt frequency, intervals, edits, and decision boundaries without storing raw prompt text.</li>
+          <li>Separated deterministic rule-based classification from natural-language insight formatting with multi-tier fallback handling.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">FastAPI</span>
+          <span class="tag">TypeScript</span>
+          <span class="tag">React</span>
+          <span class="tag">Spring Boot</span>
+          <span class="tag">Chrome Extension</span>
+        </div>
+      </article>
+    </section>
+
+    <section>
+      <h2>Experience &amp; Earlier Systems</h2>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-top">
+            <div class="card-title">Studio Yamyam (iSolutionTech)</div>
+            <div class="card-meta">Mar – Jul 2025</div>
+          </div>
+          <div class="card-sub">QA &amp; Backend Engineering Intern (National Work-Study)</div>
+          <ul class="small-list">
+            <li>QA testing &amp; migration support for Yonsei Univ. Medical Sebit LMS (Ho Chi Minh campus).</li>
+            <li><strong>Translated API specifications &amp; Swagger annotations</strong> into English and Vietnamese.</li>
+            <li>Authored onboarding setup guides, Git branch workflows, Postman QA manuals, and fixed Spring Boot pagination/validation bugs.</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card-top">
+            <div class="card-title">Zi밋 (ZIMEET) — Campus Chat</div>
+            <div class="card-meta">Jan – May 2025</div>
+          </div>
+          <div class="card-sub">Backend Engineer (6-Person Team)</div>
+          <ul class="small-list">
+            <li>Refactored STOMP WebSocket routing from user-ID to room-ID channels to reduce broadcast bottlenecks.</li>
+            <li>Built a Redis + MongoDB hybrid message persistence layer for live campus festivals (peak DAU 358, 73 concurrent users).</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education, Awards &amp; Leadership</h2>
+      <div class="grid-2">
+        <div class="card">
+          <div class="card-title" style="margin-bottom:6px;">Education &amp; Credentials</div>
+          <ul class="small-list">
+            <li><strong>The Catholic University of Korea</strong> (Mar 2022 – Present, Graduation Deferred)<br />B.S. in Computer Science &amp; Information Engineering · GPA <strong>3.86 / 4.5</strong> (Major <strong>4.05 / 4.5</strong>)</li>
+            <li><strong>SQLD</strong> (SQL Developer Certification, Dec 2024)</li>
+            <li><strong>Languages:</strong> Korean (Native), English (Technical Reading &amp; Documentation)</li>
+            <li><strong>Leadership:</strong> GDG on Campus CUK Tech Team Lead (2024–2025), UMC 7th Backend Team Lead, C++ Algorithm Mentor (SOS Class)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <div class="card-title" style="margin-bottom:6px;">Selected Awards</div>
+          <ul class="small-list">
+            <li><strong>Gold Prize</strong> — Catholic Univ. Programming Contest (ICPC Prelim, 2024.10)</li>
+            <li><strong>Grand Prize &amp; Special Award</strong> — Seoul Woman Tech Hackathon (2025.08)</li>
+            <li><strong>Excellence Award</strong> — Scoop AI Hackathon in Seoul (2025.12)</li>
+            <li><strong>Excellence &amp; Teamwork Award</strong> — Blaybus MVP Hackathon S2 (2025.08)</li>
+            <li><strong>Excellence Award</strong> — CUK CS Competency Competition (2025.11)</li>
+            <li><strong>Encouragement Award</strong> — Korea Tourism Data Contest (2025.11)</li>
+            <li><strong>Grand Prize</strong> — UMC 6th National Demo Day (2024.08)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>Haeun Park · South Korea</span>
+      <span>GitHub: github.com/haeun9634 · Blog: mint10.tistory.com</span>
+    </footer>
+  </div>
+</body>
+</html>
